@@ -238,6 +238,141 @@
             margin-bottom: 0;
         }
 
+
+        /* ---------- Holiday referral promotion ---------- */
+        .holiday { max-width: 1040px; margin: 10px auto 0; padding: 18px 24px 0; }
+
+        .hol-panel {
+            position: relative;
+            overflow: hidden;
+            border-radius: 26px;
+            background: linear-gradient(170deg, #2d57ab 0%, #234384 55%, #1c3669 100%);
+            padding: 46px 48px 54px;
+            display: grid;
+            grid-template-columns: 1fr auto;
+            gap: 32px;
+            align-items: center;
+        }
+
+        /* snow */
+        .snow { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+        .snow i {
+            position: absolute;
+            top: -12px;
+            display: block;
+            border-radius: 50%;
+            background: #fff;
+            opacity: 0;
+            animation: fall linear infinite;
+        }
+        @keyframes fall {
+            0%   { transform: translate3d(0, -12px, 0); opacity: 0; }
+            12%  { opacity: var(--o, .5); }
+            88%  { opacity: var(--o, .5); }
+            100% { transform: translate3d(var(--dx, 14px), 420px, 0); opacity: 0; }
+        }
+
+        /* soft snowdrift along the bottom */
+        .hol-panel::after {
+            content: "";
+            position: absolute;
+            left: -5%; right: -5%; bottom: -46px;
+            height: 96px;
+            border-radius: 50% 50% 0 0;
+            background: rgba(255,255,255,0.12);
+        }
+
+        .hol-copy { position: relative; z-index: 2; max-width: 540px; }
+
+        .hol-eyebrow {
+            font-size: 11.5px;
+            font-weight: 700;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: var(--gold-pale);
+            margin-bottom: 16px;
+        }
+
+        .hol-title {
+            font-family: var(--font-serif);
+            font-size: 46px;
+            font-weight: 600;
+            line-height: 1.1;
+            letter-spacing: -0.02em;
+            color: #ffffff;
+            margin-bottom: 20px;
+        }
+
+        .hol-offer {
+            font-family: var(--font-serif);
+            font-size: 27px;
+            font-weight: 600;
+            line-height: 1.3;
+            color: var(--gold-pale);
+            margin-bottom: 18px;
+        }
+
+        .hol-body { font-size: 16px; line-height: 1.65; color: #d4ddef; max-width: 470px; }
+
+        .hol-art { position: relative; z-index: 2; width: 270px; }
+        .hol-art svg { width: 100%; height: auto; display: block; }
+
+        /* how it works */
+        .hol-how {
+            font-family: var(--font-serif);
+            font-size: 24px;
+            font-style: italic;
+            font-weight: 600;
+            color: var(--navy);
+            margin: 34px 0 16px;
+        }
+
+        .hol-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+
+        .hol-step {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 22px 24px;
+        }
+
+        .hol-step .num {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 26px; height: 26px;
+            border-radius: 50%;
+            background: var(--navy);
+            color: #fff;
+            font-size: 13px;
+            font-weight: 700;
+            margin-right: 9px;
+            vertical-align: -5px;
+        }
+
+        .hol-step h4 { display: inline; font-size: 16.5px; font-weight: 700; color: var(--navy); }
+        .hol-step p { font-size: 14.5px; color: var(--text-secondary); line-height: 1.6; margin-top: 11px; }
+
+        .hol-fine {
+            margin-top: 20px;
+            font-size: 12.5px;
+            line-height: 1.6;
+            color: var(--text-muted);
+            max-width: 760px;
+        }
+
+        @media (max-width: 760px) {
+            .holiday { padding: 14px 20px 0; }
+            .hol-panel { grid-template-columns: 1fr; padding: 32px 26px 40px; gap: 22px; justify-items: center; text-align: center; }
+            .hol-copy { max-width: none; }
+            .hol-body { max-width: none; }
+            .hol-art { width: 190px; }
+            .hol-title { font-size: 33px; }
+            .hol-offer { font-size: 22px; }
+            .hol-steps { grid-template-columns: 1fr; gap: 12px; }
+            .hol-how { font-size: 21px; }
+        }
+
         /* ---------- Sections ---------- */
         .section { max-width: 1040px; margin: 0 auto; padding: 46px 24px; }
 
@@ -652,6 +787,7 @@
 
         @media (prefers-reduced-motion: reduce) {
             * { transition: none !important; }
+            .snow i { animation: none !important; opacity: var(--o, .45); }
         }
     </style>
 </head>
@@ -698,6 +834,118 @@
         <p class="band band-where">Weekly 90-minute in-person classes in Redmond / Bellevue<span class="band-where-alt">and live online classes</span></p>
         <p class="band band-mentor">Taught by a dedicated, experienced mentor with proven results</p>
     </header>
+
+    <section class="holiday" id="holiday">
+        <div class="hol-panel">
+            <div class="snow" aria-hidden="true">
+                <i style="left:54.4%;width:3.6px;height:3.6px;animation-duration:18.4s;animation-delay:-5.2s;--dx:1px;--o:0.43"></i>
+                <i style="left:41.6%;width:5.7px;height:5.7px;animation-duration:11.0s;animation-delay:-8.0s;--dx:-15px;--o:0.43"></i>
+                <i style="left:97.9%;width:3.5px;height:3.5px;animation-duration:16.1s;animation-delay:-7.6s;--dx:13px;--o:0.47"></i>
+                <i style="left:17.9%;width:3.9px;height:3.9px;animation-duration:14.1s;animation-delay:-14.3s;--dx:4px;--o:0.37"></i>
+                <i style="left:66.5%;width:3.4px;height:3.4px;animation-duration:15.1s;animation-delay:-4.0s;--dx:-5px;--o:0.6"></i>
+                <i style="left:51.3%;width:5.0px;height:5.0px;animation-duration:17.6s;animation-delay:-10.6s;--dx:8px;--o:0.45"></i>
+                <i style="left:61.1%;width:5.0px;height:5.0px;animation-duration:11.0s;animation-delay:-16.9s;--dx:-7px;--o:0.35"></i>
+                <i style="left:16.0%;width:3.6px;height:3.6px;animation-duration:10.7s;animation-delay:-7.2s;--dx:-5px;--o:0.55"></i>
+                <i style="left:46.5%;width:5.6px;height:5.6px;animation-duration:16.6s;animation-delay:-5.8s;--dx:21px;--o:0.57"></i>
+                <i style="left:94.8%;width:4.9px;height:4.9px;animation-duration:19.7s;animation-delay:-3.7s;--dx:-12px;--o:0.67"></i>
+                <i style="left:3.6%;width:5.5px;height:5.5px;animation-duration:19.1s;animation-delay:-2.4s;--dx:-20px;--o:0.65"></i>
+                <i style="left:94.1%;width:5.4px;height:5.4px;animation-duration:17.2s;animation-delay:-13.7s;--dx:-11px;--o:0.3"></i>
+                <i style="left:62.1%;width:5.4px;height:5.4px;animation-duration:19.5s;animation-delay:-9.3s;--dx:-28px;--o:0.37"></i>
+                <i style="left:44.8%;width:3.2px;height:3.2px;animation-duration:10.3s;animation-delay:-3.5s;--dx:0px;--o:0.35"></i>
+                <i style="left:12.4%;width:3.0px;height:3.0px;animation-duration:10.3s;animation-delay:-14.1s;--dx:20px;--o:0.38"></i>
+                <i style="left:62.7%;width:5.4px;height:5.4px;animation-duration:12.4s;animation-delay:-6.0s;--dx:21px;--o:0.59"></i>
+                <i style="left:61.4%;width:5.1px;height:5.1px;animation-duration:15.7s;animation-delay:-5.7s;--dx:10px;--o:0.6"></i>
+                <i style="left:6.9%;width:3.5px;height:3.5px;animation-duration:12.9s;animation-delay:-16.0s;--dx:-12px;--o:0.56"></i>
+                <i style="left:43.5%;width:3.7px;height:3.7px;animation-duration:15.0s;animation-delay:-16.1s;--dx:9px;--o:0.45"></i>
+                <i style="left:16.0%;width:3.6px;height:3.6px;animation-duration:14.7s;animation-delay:-11.6s;--dx:28px;--o:0.42"></i>
+                <i style="left:92.2%;width:5.5px;height:5.5px;animation-duration:14.4s;animation-delay:-4.0s;--dx:-15px;--o:0.65"></i>
+                <i style="left:18.3%;width:4.6px;height:4.6px;animation-duration:16.5s;animation-delay:-3.0s;--dx:-26px;--o:0.54"></i>
+                <i style="left:6.6%;width:4.3px;height:4.3px;animation-duration:19.7s;animation-delay:-8.3s;--dx:-11px;--o:0.34"></i>
+                <i style="left:30.6%;width:3.5px;height:3.5px;animation-duration:11.2s;animation-delay:-12.6s;--dx:6px;--o:0.57"></i>
+                <i style="left:11.8%;width:3.3px;height:3.3px;animation-duration:19.3s;animation-delay:-0.2s;--dx:-7px;--o:0.61"></i>
+                <i style="left:23.6%;width:3.1px;height:3.1px;animation-duration:16.4s;animation-delay:-4.5s;--dx:-9px;--o:0.45"></i>
+                <i style="left:30.3%;width:4.6px;height:4.6px;animation-duration:17.3s;animation-delay:-13.7s;--dx:27px;--o:0.33"></i>
+                <i style="left:26.3%;width:5.8px;height:5.8px;animation-duration:18.0s;animation-delay:-13.7s;--dx:-16px;--o:0.35"></i>
+                <i style="left:28.1%;width:5.4px;height:5.4px;animation-duration:17.5s;animation-delay:-6.6s;--dx:9px;--o:0.58"></i>
+                <i style="left:29.2%;width:2.8px;height:2.8px;animation-duration:18.1s;animation-delay:-12.7s;--dx:17px;--o:0.58"></i>
+            </div>
+            <div class="hol-copy">
+                <p class="hol-eyebrow">Holiday Referral Offer</p>
+                <h2 class="hol-title">Share the gift<br>of learning</h2>
+                <p class="hol-offer">$100 for you.<br>A free month for them.</p>
+                <p class="hol-body">This season, introduce a friend to Math Minded. Their child&rsquo;s first month is free, a $150 value. When they stay on, you receive $100 as thanks.</p>
+            </div>
+            <div class="hol-art" aria-hidden="true">
+                <svg viewBox="0 0 300 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A decorated Christmas tree beside Santa with a sack of gifts">
+                <!-- tree -->
+                <g>
+                <path d="M100 32 L135 92 L65 92 Z" fill="#2f9152"/>
+                <path d="M100 68 L146 136 L54 136 Z" fill="#2f9152"/>
+                <path d="M100 108 L158 186 L42 186 Z" fill="#2f9152"/>
+                <path d="M100 32 L135 92 L100 92 Z" fill="#38a65f"/>
+                <path d="M100 68 L146 136 L100 136 Z" fill="#38a65f"/>
+                <path d="M100 108 L158 186 L100 186 Z" fill="#38a65f"/>
+                <rect x="92" y="186" width="16" height="20" fill="#8a5a2f"/>
+                <!-- star -->
+                <path d="M100 10 L105 24 L119 24 L108 33 L112 47 L100 38 L88 47 L92 33 L81 24 L95 24 Z" fill="#efc95a"/>
+                <!-- baubles -->
+                <circle cx="86" cy="80" r="4.5" fill="#efc95a"/>
+                <circle cx="116" cy="76" r="4" fill="#ffffff"/>
+                <circle cx="78" cy="124" r="4.5" fill="#d6453d"/>
+                <circle cx="122" cy="120" r="4" fill="#efc95a"/>
+                <circle cx="100" cy="150" r="4.5" fill="#ffffff"/>
+                <circle cx="70" cy="170" r="4" fill="#efc95a"/>
+                <circle cx="132" cy="166" r="4.5" fill="#d6453d"/>
+                </g>
+                <!-- gifts -->
+                <g>
+                <rect x="52" y="190" width="30" height="24" rx="2" fill="#efc95a"/>
+                <rect x="64" y="190" width="6" height="24" fill="#fffdf8"/>
+                <rect x="88" y="196" width="26" height="18" rx="2" fill="#fffdf8"/>
+                <rect x="98" y="196" width="6" height="18" fill="#d6453d"/>
+                </g>
+                <!-- santa -->
+                <g>
+                <!-- sack -->
+                <path d="M246 170 q-8 -34 10 -46 q20 -10 30 8 q10 22 2 38 z" fill="#9a6b3f"/>
+                <rect x="258" y="124" width="9" height="9" rx="1.5" fill="#efc95a"/>
+                <rect x="270" y="130" width="8" height="8" rx="1.5" fill="#d6453d"/>
+                <!-- legs / boots -->
+                <rect x="196" y="190" width="15" height="20" rx="3" fill="#2b2b2b"/>
+                <rect x="218" y="190" width="15" height="20" rx="3" fill="#2b2b2b"/>
+                <!-- body -->
+                <path d="M192 128 q22 -12 44 0 l8 66 h-60 z" fill="#d6453d"/>
+                <!-- belt -->
+                <rect x="186" y="168" width="58" height="12" fill="#2b2b2b"/>
+                <rect x="207" y="167" width="14" height="14" rx="2" fill="#efc95a"/>
+                <!-- arm toward sack -->
+                <path d="M236 136 q24 4 26 26 l-13 3 q-4 -14 -17 -17 z" fill="#d6453d"/>
+                <!-- beard + face -->
+                <circle cx="214" cy="112" r="24" fill="#ffffff"/>
+                <circle cx="214" cy="104" r="17" fill="#f3c9a2"/>
+                <path d="M197 108 q17 30 34 0 q-4 26 -17 26 q-13 0 -17 -26 z" fill="#ffffff"/>
+                <circle cx="207" cy="101" r="2.3" fill="#2b2b2b"/>
+                <circle cx="221" cy="101" r="2.3" fill="#2b2b2b"/>
+                <circle cx="214" cy="110" r="3.2" fill="#e8a98a"/>
+                <!-- hat -->
+                <path d="M229 90 q20 -6 20 -20 l11 3 q-2 20 -26 28 z" fill="#d6453d"/>
+                <circle cx="256" cy="66" r="8" fill="#ffffff"/>
+                <path d="M194 92 q16 -30 42 -8 q5 5 3 9 q-24 -11 -45 1 z" fill="#d6453d"/>
+                <rect x="191" y="87" width="48" height="11" rx="5.5" fill="#ffffff"/>
+                </g>
+                </svg>
+            </div>
+        </div>
+
+        <h3 class="hol-how">How it works</h3>
+        <div class="hol-steps">
+            <div class="hol-step"><span class="num">1</span><h4>Share</h4><p>Tell a friend or family member about Math Minded.</p></div>
+            <div class="hol-step"><span class="num">2</span><h4>Enroll</h4><p>They enroll their child and mention your name.</p></div>
+            <div class="hol-step"><span class="num">3</span><h4>Celebrate</h4><p>Their first month is free, and you receive $100. Happy holidays!</p></div>
+        </div>
+
+        <p class="hol-fine">Offer valid for new enrollments through January 31, 2027. The new student&rsquo;s first month is free. The $100 is awarded to the referring family once the new student continues into their second month of classes.</p>
+    </section>
 
     <section class="section" id="record">
         <div class="record-grid">
