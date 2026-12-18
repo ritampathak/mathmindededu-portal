@@ -318,43 +318,8 @@
         .hol-art svg { width: 100%; height: auto; display: block; }
 
         /* how it works */
-        .hol-how {
-            font-family: var(--font-serif);
-            font-size: 24px;
-            font-style: italic;
-            font-weight: 600;
-            color: var(--navy);
-            margin: 34px 0 16px;
-        }
-
-        .hol-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-
-        .hol-step {
-            background: var(--card);
-            border: 1px solid var(--border);
-            border-radius: 16px;
-            padding: 22px 24px;
-        }
-
-        .hol-step .num {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            width: 26px; height: 26px;
-            border-radius: 50%;
-            background: var(--navy);
-            color: #fff;
-            font-size: 13px;
-            font-weight: 700;
-            margin-right: 9px;
-            vertical-align: -5px;
-        }
-
-        .hol-step h4 { display: inline; font-size: 16.5px; font-weight: 700; color: var(--navy); }
-        .hol-step p { font-size: 14.5px; color: var(--text-secondary); line-height: 1.6; margin-top: 11px; }
-
         .hol-fine {
-            margin-top: 20px;
+            margin-top: 22px;
             font-size: 12.5px;
             line-height: 1.6;
             color: var(--text-muted);
@@ -369,8 +334,6 @@
             .hol-art { width: 190px; }
             .hol-title { font-size: 33px; }
             .hol-offer { font-size: 22px; }
-            .hol-steps { grid-template-columns: 1fr; gap: 12px; }
-            .hol-how { font-size: 21px; }
         }
 
         /* ---------- Sections ---------- */
@@ -642,8 +605,22 @@
         .dnext:hover { background: var(--navy-deep); }
         .dnext .lbl { display: block; font-size: 10.5px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold-pale); margin-bottom: 2px; }
 
+        .syl-note {
+            margin-top: 28px;
+            padding: 18px 22px;
+            border-left: 3px solid var(--gold-line);
+            background: var(--cream-deep);
+            border-radius: 0 12px 12px 0;
+            font-size: 14.5px;
+            line-height: 1.65;
+            color: var(--text-secondary);
+            max-width: 760px;
+        }
+
+        .syl-note strong { color: var(--navy); font-weight: 700; }
+
         .syl-rights {
-            margin-top: 26px;
+            margin-top: 22px;
             padding-top: 18px;
             border-top: 1px solid var(--border);
             font-size: 12.5px;
@@ -905,43 +882,33 @@
                 <rect x="98" y="196" width="6" height="18" fill="#d6453d"/>
                 </g>
                 <!-- santa -->
-                <g>
-                <!-- sack -->
-                <path d="M246 170 q-8 -34 10 -46 q20 -10 30 8 q10 22 2 38 z" fill="#9a6b3f"/>
-                <rect x="258" y="124" width="9" height="9" rx="1.5" fill="#efc95a"/>
-                <rect x="270" y="130" width="8" height="8" rx="1.5" fill="#d6453d"/>
-                <!-- legs / boots -->
-                <rect x="196" y="190" width="15" height="20" rx="3" fill="#2b2b2b"/>
-                <rect x="218" y="190" width="15" height="20" rx="3" fill="#2b2b2b"/>
-                <!-- body -->
-                <path d="M192 128 q22 -12 44 0 l8 66 h-60 z" fill="#d6453d"/>
-                <!-- belt -->
-                <rect x="186" y="168" width="58" height="12" fill="#2b2b2b"/>
-                <rect x="207" y="167" width="14" height="14" rx="2" fill="#efc95a"/>
-                <!-- arm toward sack -->
-                <path d="M236 136 q24 4 26 26 l-13 3 q-4 -14 -17 -17 z" fill="#d6453d"/>
-                <!-- beard + face -->
-                <circle cx="214" cy="112" r="24" fill="#ffffff"/>
-                <circle cx="214" cy="104" r="17" fill="#f3c9a2"/>
-                <path d="M197 108 q17 30 34 0 q-4 26 -17 26 q-13 0 -17 -26 z" fill="#ffffff"/>
-                <circle cx="207" cy="101" r="2.3" fill="#2b2b2b"/>
-                <circle cx="221" cy="101" r="2.3" fill="#2b2b2b"/>
-                <circle cx="214" cy="110" r="3.2" fill="#e8a98a"/>
-                <!-- hat -->
-                <path d="M229 90 q20 -6 20 -20 l11 3 q-2 20 -26 28 z" fill="#d6453d"/>
-                <circle cx="256" cy="66" r="8" fill="#ffffff"/>
-                <path d="M194 92 q16 -30 42 -8 q5 5 3 9 q-24 -11 -45 1 z" fill="#d6453d"/>
-                <rect x="191" y="87" width="48" height="11" rx="5.5" fill="#ffffff"/>
+                    <path d="M254 214 q-13 -44 9 -58 q23 -14 35 9 q14 27 6 49 z" fill="#9a6b3f"/>
+                    <rect x="266" y="162" width="11" height="11" rx="2" fill="#efc95a"/>
+                    <rect x="280" y="172" width="9" height="9" rx="2" fill="#d6453d"/>
+                    <rect x="200" y="193" width="17" height="20" rx="4" fill="#2b2b2b"/>
+                    <rect x="222" y="193" width="17" height="20" rx="4" fill="#2b2b2b"/>
+                    <path d="M198 132 h40 l9 61 h-58 z" fill="#d6453d"/>
+                    <rect x="193" y="166" width="57" height="13" fill="#2b2b2b"/>
+                    <rect x="212" y="165" width="16" height="15" rx="2" fill="#efc95a"/>
+                    <path d="M199 137 q-16 9 -21 29 l15 6 q4 -16 16 -21 z" fill="#bf342e"/>
+                    <rect x="175" y="163" width="18" height="10" rx="5" fill="#ffffff" transform="rotate(20 184 168)"/>
+                    <circle cx="183" cy="182" r="9.5" fill="#2b2b2b"/>
+                    <path d="M237 137 q20 2 28 17 l-15 10 q-5 -11 -15 -11 z" fill="#bf342e"/>
+                    <rect x="246" y="154" width="18" height="10" rx="5" fill="#ffffff" transform="rotate(34 255 159)"/>
+                    <circle cx="264" cy="170" r="9.5" fill="#2b2b2b"/>
+                    <circle cx="218" cy="112" r="25" fill="#ffffff"/>
+                    <circle cx="218" cy="103" r="17" fill="#f3c9a2"/>
+                    <path d="M201 108 q17 31 34 0 q-3 27 -17 27 q-14 0 -17 -27 z" fill="#ffffff"/>
+                    <circle cx="211" cy="100" r="2.4" fill="#2b2b2b"/>
+                    <circle cx="225" cy="100" r="2.4" fill="#2b2b2b"/>
+                    <circle cx="218" cy="109" r="3.2" fill="#e8a98a"/>
+                    <path d="M236 80 Q262 80 272 94 L268 101 Q256 88 239 91 Z" fill="#c93f38"/>
+                    <circle cx="272" cy="97" r="9" fill="#ffffff"/>
+                    <path d="M198 92 q16 -30 42 -8 q5 5 3 9 q-24 -11 -45 1 z" fill="#d6453d"/>
+                    <rect x="195" y="87" width="48" height="11" rx="5.5" fill="#ffffff"/>
                 </g>
                 </svg>
             </div>
-        </div>
-
-        <h3 class="hol-how">How it works</h3>
-        <div class="hol-steps">
-            <div class="hol-step"><span class="num">1</span><h4>Share</h4><p>Tell a friend or family member about Math Minded.</p></div>
-            <div class="hol-step"><span class="num">2</span><h4>Enroll</h4><p>They enroll their child and mention your name.</p></div>
-            <div class="hol-step"><span class="num">3</span><h4>Celebrate</h4><p>Their first month is free, and you receive $100. Happy holidays!</p></div>
         </div>
 
         <p class="hol-fine">Offer valid for new enrollments through January 31, 2027. The new student&rsquo;s first month is free. The $100 is awarded to the referring family once the new student continues into their second month of classes.</p>
@@ -1105,6 +1072,8 @@
             <div class="detail" id="b8"><button class="dclose" aria-label="Close">&times;</button><h4>Stage 8 &middot; Logic &amp; Reasoning</h4><p class="dfoc">Systematic deduction &middot; 2 classes</p><div class="topic"><div class="tn"><span class="tnum">8.1</span>Who's Telling the Truth?</div><ul class="tl"><li>Deductive puzzles in which each character either always tells the truth or always lies. Solutions are derived by identifying contradictions and testing each consistent assignment</li></ul></div><div class="topic"><div class="tn"><span class="tnum">8.2</span>Ordering &amp; Conditions</div><ul class="tl"><li>Transitive and non-transitive ranking problems using comparative clues. Includes linear, circular, and conditionally structured clue sets</li></ul></div><div class="topic"><div class="tn"><span class="tnum">8.3</span>Matching &amp; Elimination Puzzles</div><ul class="tl"><li>Multi-category matching problems solved via elimination grids. Clues include direct assignments, negative constraints, and conditional if-then statements</li></ul></div><div class="topic"><div class="tn"><span class="tnum">8.4</span>Venn Diagrams</div><ul class="tl"><li>Set representation using two- and three-circle Venn diagrams</li><li>Application of the inclusion-exclusion principle; calculation of elements belonging to none of the sets</li></ul></div><div class="dnav"><div class="slot"><button class="dgo dprev" data-go="b7">&larr; Stage 7 &middot; Smart Counting</button></div><div class="slot right"><button class="dgo dnext" data-go="b9"><span class="lbl">Next stage</span>Stage 9 &middot; Shapes &amp; Space &rarr;</button></div></div></div>
             <div class="detail" id="b9"><button class="dclose" aria-label="Close">&times;</button><h4>Stage 9 &middot; Shapes &amp; Space</h4><p class="dfoc">Spatial reasoning and construction &middot; 2 classes</p><div class="topic"><div class="tn"><span class="tnum">9.1</span>Reflection &amp; Mirrors</div><ul class="tl"><li>Reflection of shapes and alphanumeric characters across vertical, horizontal, and diagonal axes</li><li>Interpretation of mirror-image clock faces</li><li>Double-reflection equivalence</li></ul></div><div class="topic"><div class="tn"><span class="tnum">9.2</span>Rotation &amp; Symmetry</div><ul class="tl"><li>Lines of symmetry in regular and irregular figures; rotation of shapes by 90 and 180 degrees about a centre</li><li>Order of rotational symmetry and its relationship to reflective symmetry</li></ul></div><div class="topic"><div class="tn"><span class="tnum">9.3</span>Folding &amp; Assembly</div><ul class="tl"><li>Paper-folding problems requiring prediction of hole positions and layer counts after folding and punching</li><li>Identification of missing pieces in jigsaw-style completion grids</li></ul></div><div class="topic"><div class="tn"><span class="tnum">9.4</span>Compound Shapes</div><ul class="tl"><li>Area and perimeter of composite figures including L-shapes, T-shapes, staircases, and crosses</li><li>Decomposition into standard rectangles and subtraction of removed sections</li></ul></div><div class="topic"><div class="tn"><span class="tnum">9.5</span>Dice &amp; Probability</div><ul class="tl"><li>Properties of a standard die</li><li>Determination of visible and hidden face values in single and stacked dice</li><li>Enumeration of outcomes and calculation of probability for simple events</li></ul></div><div class="dnav"><div class="slot"><button class="dgo dprev" data-go="b8">&larr; Stage 8 &middot; Logic &amp; Reasoning</button></div><div class="slot right"></div></div></div>
         </div>
+
+        <p class="syl-note">You don&rsquo;t need to work out which band your child belongs in. Grades overlap on purpose &mdash; a <strong>Grade 2</strong> child may suit <strong>Grades 1 &ndash; 2</strong> or <strong>Grades 2 &ndash; 3</strong>; it is decided together with you, guided by our own assessment, so they get the most out of the school year.</p>
 
         <p class="syl-rights">Our syllabus is developed in-house, from an analysis of curriculum and competitive mathematics across the United States. &copy; 2026 Math Minded LLC. All rights reserved.</p>
     </section>
